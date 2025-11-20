@@ -1,6 +1,6 @@
 # Motivation:
 In todays life manually genertaing quizzes is very difficult for teachers in this regular test schedules. Also students face lask of high quality practise material content.
-So this quiz generator can be used very effectively for revision purposes to students as it geneartes any subjects,custom difficulty with as much amount of questions you want for revision. Also teachers can use this as platform to conduct quizzes to as it inbulit with feature og anticheating if detected test auto-submits there only.
+So this quiz generator can be used very effectively for revision purposes to students as it geneartes any subjects,custom difficulty with as much amount of questions you want for revision. Also teachers can use this as platform to conduct quizzes to as it inbulit with feature like anticheating so if cheating is detected test auto-submits there only.
 
 # AI Quiz Generator
 
