@@ -5,7 +5,7 @@ from datetime import datetime
 import PIL.Image
 import os
 
-gemini_api_key = 'AIzaSyBbRFapGuck3gaPysHMQJZR6-Bt18jGWh4'
+gemini_api_key = 'xxxxxxxxxxxxx'
 genai.configure(api_key = gemini_api_key)
 model = genai.GenerativeModel('gemini-2.0-flash-lite')
 
